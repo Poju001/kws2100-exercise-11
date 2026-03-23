@@ -1,0 +1,39 @@
+{
+  "name": "kws2100-exercise-11",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsc --noEmit && prettier --check .",
+    "dev": "vite",
+    "prepare": "husky",
+    "build": "vite build",
+    "postinstall": "cd server && npm install",
+    "start": "cd server && npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Poju001/kws2100-exercise-11.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Poju001/kws2100-exercise-11/issues"
+  },
+  "homepage": "https://github.com/Poju001/kws2100-exercise-11#readme",
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "husky": "^9.1.7",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.2"
+  },
+  "dependencies": {
+    "ol": "^10.8.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
